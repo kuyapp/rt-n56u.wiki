@@ -6,6 +6,7 @@ git clone https://github.com/kuyapp/rt-n56u.git
 apt-get install build-essential gawk pkg-config gettext automake autoconf libtool bison flex zlib1g-dev libgmp3-dev libmpfr-dev libmpc-dev texinfo mc autopoint
 cd /opt/rt-n56u/toolchain-mipsel
 ./clean_sources
+./clean_toolchain
 ./build_toolchain
 
 rm /opt/rt-n56u/trunk/.config
