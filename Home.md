@@ -1,9 +1,9 @@
 ```
-apt-get update
-apt-get install git
+apt-get -y update
+apt-get -y install git
 cd /opt
 git clone https://github.com/kuyapp/rt-n56u.git
-apt-get install build-essential gawk pkg-config gettext automake autoconf libtool bison flex zlib1g-dev libgmp3-dev libmpfr-dev libmpc-dev texinfo mc autopoint
+apt-get -y install build-essential gawk pkg-config gettext automake autoconf libtool bison flex zlib1g-dev libgmp3-dev libmpfr-dev libmpc-dev texinfo mc autopoint
 cd /opt/rt-n56u/toolchain-mipsel
 ./clean_sources
 ./clean_toolchain
